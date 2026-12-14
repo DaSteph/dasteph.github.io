@@ -1,4 +1,4 @@
-## Brindlewood Bay mit 6 Neulingen
+# Brindlewood Bay mit 6 Neulingen
 
 Im Discord vom Irrlicht-Verein wurde eine SL für eine Gruppe Rollenspielneulinge gesucht.
 Ich habe mich gemeldet und weil sie Krimi auswahren entschieden wir und für Brindlewood Bay.
